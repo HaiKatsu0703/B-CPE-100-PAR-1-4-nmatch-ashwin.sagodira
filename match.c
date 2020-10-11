@@ -7,7 +7,7 @@
 #include "my.h"
 
 
-int match(char const *s1, char const *s2)
+int  match(char  const *s1 , char  const *s2)
 {
     if (*s1 != '\0' || *s2 == '*')
     {
