@@ -4,6 +4,7 @@
 ** File description:
 ** 
 */
+
 #include "my.h"
 
 
@@ -12,7 +13,7 @@ int  match(char  const *s1 , char  const *s2)
     if (*s1 != '\0' || *s2 == '*')
     {
         s1++;
-        return (match)
+        return (match);
         else
         {
             s2++;

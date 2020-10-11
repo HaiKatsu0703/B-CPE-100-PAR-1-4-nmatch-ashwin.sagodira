@@ -1,21 +1,18 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_isneg
+** MY_ISNEG.C
 ** File description:
-** task04
+** check if a number is positive or negative
 */
 
-#include <stdio.h>
+void my_putchar(char c);
 
-int my_isneg(int nb)
+int my_isneg(int n)
 {
-    if ( nb >= 0)
-    {
-        putchar('P');
+    if (n < 0) {
+        my_putchar('N');
+    } else {
+        my_putchar('P');
     }
-    else
-    {
-        putchar('N');
-    }
-    return(0);
+    return 0;
 }

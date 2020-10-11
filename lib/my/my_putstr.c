@@ -1,17 +1,14 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_putstr
+** MY_PUTSTR.C
 ** File description:
-** task02
+** Display all the char of the string
 */
 
-int  my_putstr(char const *str)
-{
-    int i = 0;
+void my_putchar(char c);
 
-    while(str[i] != '\0')
-    {
+int my_putstr(char const *str)
+{
+    for (int i = 0; str[i] != '\0'; i++)
         my_putchar(str[i]);
-        i = i + 1;
-    }
 }

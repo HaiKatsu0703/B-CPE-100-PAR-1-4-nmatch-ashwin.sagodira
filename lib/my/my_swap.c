@@ -1,14 +1,13 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_swap
+** MY_SWAP.C
 ** File description:
-** task01
+** swap the two parameters providen
 */
 
-void  my_swap(int *a, int *b)
+void my_swap(int *a, int *b)
 {
-    int z;
-    z = *b;
-    *b = *a;
-    *a = z;
+    int c = *a;
+    *a = *b;
+    *b = c;
 }

@@ -1,23 +1,31 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_strstr
+** MY_STRSTR.C
 ** File description:
-** task05
+** search the first occurrence in string
 */
 
-/*
-int my_strlen(char const *str)
+int my_strlen_strstr(char const *str)
 {
     int i = 0;
     while (str[i] != '\0') {
-        i ++;
+        i += 1;
     }
-    return(i);
+    return i;
 }
-*/
-char *my_strstr(char *str , char  const *to_find)
-{
-    return 0;
 
+char *my_strstr(char *str, char const *to_find)
+{
+    int tf_ix;
+    int str_ix;
+
+    int tf_length = my_strlen_strstr(to_find);
+
+    for (str_ix = 0; str[str_ix] != '\0'; str_ix++) {
+        for (tf_ix = 0; str[str_ix] == to_find[tf_ix]; tf_ix++, str_ix++);
+        if (tf_ix == tf_length)
+            return str;
+        *str++;
+    }
+    return 0;
 }
-    

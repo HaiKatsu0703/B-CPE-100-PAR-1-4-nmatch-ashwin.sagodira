@@ -1,24 +1,17 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_strcpy
+** MY_STRCPY.C
 ** File description:
-**Write a function that copies a string into another. 
+** copy the provided string
 */
 
-#include <stdio.h>
-#include <unistd.h>
-/*
-int  my_strlen(char const *dest)
+char *my_strcpy(char *dest, char const *src)
 {
-    int a = 0;
-    while(dest[a] != '\0')
-    {
-        a++;
-    }
-    return(i);
-}*/
+    int i;
 
-char *my_strcpy(char *dest , char  const *src)
-{
-    return 0;
+    for (i = 0; src[i] != '\0'; i++) {
+        dest[i] = src[i];
+    }
+    dest[i] = '\0';
+    return dest;
 }

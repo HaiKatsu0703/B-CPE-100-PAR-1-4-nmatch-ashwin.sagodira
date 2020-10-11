@@ -1,45 +1,26 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_revstr
+** MY_REVSTR.C
 ** File description:
-** Write a function that reverses a string
+** reverse the string
 */
 
-#include <unistd.h>
-#include <stdio.h>
-/*
-char my_strlen(char *str)
-{
-    int i = 0;
-    while (str[i] != '\0')
-    {
-        i++;
-    }
-    return (i);
-}
-*/
 char *my_revstr(char *str)
 {
-    /*char a[] = "str";
-    int i = 0;
-    int z = my_strlen(str);
-    z--;
-    while (z >= i)
-    {
-        a[0] = str[i];
-        str[i] = str[z];
-        str[z] = a[0];
-        i++;
-        z--;
-    }*/
-    return 0;
+    int length;
+    int n;
+    int middle;
+
+    for (length = 0; str[length] != '\0'; length++);
+    char tmp;
+    n = length - 1;
+    middle = length / 2;
+    for (int i = 0; n > middle; i++) {
+        tmp = str[n];
+        str[n] = str[i];
+        str[i] = tmp;
+        n--;
+    }
+    return str;
+
 }
-/*
-int main()
-{
-    char src[] = "abcdefghiklmnopqrstuvwxyz\n";
-    my_revstr(src);
-    printf("%s\n", src);
-    return 0;
-}
-*/

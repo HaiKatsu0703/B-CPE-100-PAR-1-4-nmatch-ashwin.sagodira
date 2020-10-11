@@ -1,11 +1,13 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_putchar
+** MY_PUTCHAR.C
 ** File description:
-** 
+** only allowed function for C pool
 */
 
-int my_putchar(char c)
+#include <unistd.h>
+
+void my_putchar(char c)
 {
     write(1, &c, 1);
 }

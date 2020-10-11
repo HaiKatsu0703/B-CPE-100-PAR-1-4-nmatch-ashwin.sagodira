@@ -1,10 +1,4 @@
-#!/usr/bin/env bash
-##
-## EPITECH PROJECT, 2020
-## build
-## File description:
-## 
-##
+#!/bin/bash
 
-gcc -c *.c
-ar rc libmy.a *.o
+gcc -c *.c;
+ar rc libmy.a *.o;

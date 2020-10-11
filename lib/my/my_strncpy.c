@@ -1,41 +1,28 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_strcpy
+** MY_STRNCPY.C
 ** File description:
-** task01
-*/
-#include <unistd.h>
-/*
-int my_putchar(char c)
-{
-    write(1, &c, 1);
-    //return 0;
-}
+** copy n chars in another string
 */
 
-#include <unistd.h>
-#include <stdio.h>
-/*
-int my_strlen(char const *str)
+int my_strlen_ncpy(char const *str)
 {
     int i = 0;
     while (str[i] != '\0') {
-        i ++;
+        i += 1;
     }
-    return(i);
-}*/
+    return i;
+}
 
-char *my_strcpy(char *dest , char const *src, int n)
+char *my_strncpy(char *dest, char const *src, int n)
 {
+    int length  = my_strlen_ncpy(src);
+    int i;
+
+    for (i = 0; i < n && src[i] != '\0'; i++) {
+        dest[i] = src[i];
+    }
+    if (n > length)
+        dest[i] = '\0';
     return dest;
 }
-/*
-int main ()
-{
-    char src[] = "abcdefghijklmnopqrstuvwxyz\n";
-    char dest[] = "zzzzzzzzz\n";
-    my_strcpy(dest, src);
-    printf("%s\n", dest, src);
-    return 0;
-}
-*/

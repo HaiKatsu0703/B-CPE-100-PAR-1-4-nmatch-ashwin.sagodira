@@ -1,18 +1,15 @@
 /*
 ** EPITECH PROJECT, 2020
-** my_strlen
+** MY_STRLEN.C
 ** File description:
-** task03
+** return the length of the string
 */
-#include <stdio.h>
-
 
 int my_strlen(char const *str)
 {
     int i = 0;
-    while (str[i] != '\0')
-    {
-        i ++;
+    while (str[i] != '\0') {
+        i += 1;
     }
-    return(i);
+    return i;
 }
